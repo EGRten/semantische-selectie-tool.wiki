@@ -1,6 +1,6 @@
 De Semantische Selectie Tool helpt informatieprofessionals, recordmanagers en andere geïnteresseerden gemeentelijke archiefselectievoorschriften te vinden, te lezen en historisch te vergelijken. De tool omvat de selectielijsten 1996 (actualisatie 2012), 2017 en 2020.
 
-**Publicatiestatus.** De applicatie is ontwikkeld en getest. GitHub Pages is op 13 november 2026 nog uitgeschakeld. De productiebuild bevat drie selectielijsttabellen, een concordansviewer en vier Excel-downloads. Volg de voortgang via [het project](https://github.com/users/EGRten/projects/4).
+**Publicatiestatus.** De applicatie is ontwikkeld en getest. GitHub Pages is nog uitgeschakeld. De actuele publicatiestatus staat in de [README](https://github.com/EGRten/semantische-selectie-tool/blob/main/README.md). De productiebuild bevat drie selectielijsttabellen, een concordansviewer en vier Excel-downloads. Volg de voortgang via [het project](https://github.com/users/EGRten/projects/4).
 
 ## Ik wil de tool gebruiken
 

@@ -12,4 +12,4 @@ Discussies en issues zijn openbaar. Deel alleen gegevens die nodig zijn om de vr
 
 Als een gesprek leidt tot concreet werk, kan de beheerder dat vastleggen in een issue en toevoegen aan [het GitHub-project](https://github.com/users/EGRten/projects/4). Daar kun je de status van gepland en lopend werk volgen. Aankondigingen staan in Discussions.
 
-[Bronnen, betrouwbaarheid en beperkingen](https://github.com/EGRten/semantische-selectie-tool/wiki/Bronnen-betrouwbaarheid-en-beperkingen) · [Publicatie en hergebruik](https://github.com/EGRten/semantische-selectie-tool/blob/main/HERGEBRUIK.md)
+[Bronnen, betrouwbaarheid en beperkingen](https://github.com/EGRten/semantische-selectie-tool/wiki/Bronnen,-betrouwbaarheid-en-beperkingen) · [Publicatie en hergebruik](https://github.com/EGRten/semantische-selectie-tool/blob/main/HERGEBRUIK.md)

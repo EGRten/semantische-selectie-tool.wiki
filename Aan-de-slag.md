@@ -1,6 +1,6 @@
 ## Applicatie openen
 
-GitHub Pages is op 13 november 2026 nog uitgeschakeld. Zodra de applicatie daar beschikbaar is, volg je de publicatielink vanuit de repository. Raadpleeg intussen de [README](https://github.com/EGRten/semantische-selectie-tool/blob/main/README.md) voor de projectstatus en de instructies om de applicatie lokaal te bouwen.
+GitHub Pages is nog uitgeschakeld. Zodra de applicatie daar beschikbaar is, volg je de publicatielink vanuit de repository. Raadpleeg intussen de [README](https://github.com/EGRten/semantische-selectie-tool/blob/main/README.md) voor de projectstatus en de instructies om de applicatie lokaal te bouwen.
 
 ## Een voorschrift vinden
 

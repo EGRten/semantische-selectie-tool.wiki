@@ -14,4 +14,4 @@ Naast boomnavigatie en detailweergaven zijn er twee zoekmodi, doorlopende tabell
 
 Dit is een particulier, zelfstandig onderhouden initiatief zonder commercieel oogmerk. Het verschijnt op eigen verantwoordelijkheid. De officiële publicaties blijven gezaghebbend. Gebruik de tool om kandidaatvoorschriften te vinden en toets vervolgens de toepasselijkheid aan de officiële bron en de context van het dossier. De tool geeft geen zelfstandig selectieadvies.
 
-[Aan de slag](https://github.com/EGRten/semantische-selectie-tool/wiki/Aan-de-slag) · [Bronnen, betrouwbaarheid en beperkingen](https://github.com/EGRten/semantische-selectie-tool/wiki/Bronnen-betrouwbaarheid-en-beperkingen) · [Publicatie en hergebruik](https://github.com/EGRten/semantische-selectie-tool/blob/main/HERGEBRUIK.md)
+[Aan de slag](https://github.com/EGRten/semantische-selectie-tool/wiki/Aan-de-slag) · [Bronnen, betrouwbaarheid en beperkingen](https://github.com/EGRten/semantische-selectie-tool/wiki/Bronnen,-betrouwbaarheid-en-beperkingen) · [Publicatie en hergebruik](https://github.com/EGRten/semantische-selectie-tool/blob/main/HERGEBRUIK.md)

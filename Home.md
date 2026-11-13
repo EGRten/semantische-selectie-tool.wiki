@@ -8,8 +8,8 @@ Begin bij [Aan de slag](https://github.com/EGRten/semantische-selectie-tool/wiki
 
 ## Ik wil begrijpen hoe zoekresultaten tot stand komen
 
-Lees [Semantiek en AI](https://github.com/EGRten/semantische-selectie-tool/wiki/Semantiek-en-AI) voor de herkomst van zoekrelaties en [Bronnen, betrouwbaarheid en beperkingen](https://github.com/EGRten/semantische-selectie-tool/wiki/Bronnen-betrouwbaarheid-en-beperkingen) voor de status van de gegevens en controles. [Technische architectuur](https://github.com/EGRten/semantische-selectie-tool/wiki/Technische-architectuur) beschrijft hoe de applicatie gegevens laadt en verwerkt.
+Lees [Semantiek en AI](https://github.com/EGRten/semantische-selectie-tool/wiki/Semantiek-en-AI) voor de herkomst van zoekrelaties en [Bronnen, betrouwbaarheid en beperkingen](https://github.com/EGRten/semantische-selectie-tool/wiki/Bronnen,-betrouwbaarheid-en-beperkingen) voor de status van de gegevens en controles. [Technische architectuur](https://github.com/EGRten/semantische-selectie-tool/wiki/Technische-architectuur) beschrijft hoe de applicatie gegevens laadt en verwerkt.
 
 ## Ik wil vragen stellen of bijdragen
 
-Bekijk [Vragen, feedback en bijdragen](https://github.com/EGRten/semantische-selectie-tool/wiki/Vragen-feedback-en-bijdragen) voor de route naar Discussions, Issues en het projectbord. Lees [Over de Semantische Selectie Tool](https://github.com/EGRten/semantische-selectie-tool/wiki/Over-de-Semantische-Selectie-Tool) voor de achtergrond en reikwijdte van het initiatief.
+Bekijk [Vragen, feedback en bijdragen](https://github.com/EGRten/semantische-selectie-tool/wiki/Vragen,-feedback-en-bijdragen) voor de route naar Discussions, Issues en het projectbord. Lees [Over de Semantische Selectie Tool](https://github.com/EGRten/semantische-selectie-tool/wiki/Over-de-Semantische-Selectie-Tool) voor de achtergrond en reikwijdte van het initiatief.
